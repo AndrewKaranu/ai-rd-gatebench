@@ -1,0 +1,5 @@
+# Candidate CPU/GPU environment; install a PyTorch wheel for the intended
+# device first. This list is not a platform-specific lock.
+torch>=2.4,<3
+transformers>=4.48,<5
+safetensors>=0.4,<1

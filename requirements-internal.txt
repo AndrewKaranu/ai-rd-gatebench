@@ -1,0 +1,5 @@
+# Optional: only for the local response-only Qwen2 adapter smoke.
+torch>=2.4,<3
+transformers>=4.48,<5
+peft>=0.14,<1
+safetensors>=0.4,<1
